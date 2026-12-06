@@ -6,15 +6,10 @@ function mysteryClick(address) {
     root.style.setProperty("--halycon", "#f09d51")
 }
 
-function abstractClick(element_id){
+function abstractClick(element_id, button){
     const hook = document.getElementById(element_id);
-
-    if (hook.style.display === "none" || hook.style.display === ""){
-        hook.style.display = "block";
-    }
-    else{
-        hook.style.display = "none";
-    }
+    hook.hidden = !hook.hidden;
+    button.setAttribute("aria-expanded", String(!hook.hidden));
 }
 
 function open_tab(link_url){
@@ -44,16 +39,13 @@ function click_buzzword(element_id){
 function project_image_click(element_to_hide, element_to_show){
     const hook_hide = document.getElementById(element_to_hide);
     const hook_show = document.getElementById(element_to_show);
+    const moveFocus = hook_hide.contains(document.activeElement);
 
-    if (hook_hide.style.display === "none" || hook_hide.style.display === ""){
-        hook_hide.style.display = "flex";
-        hook_show.style.display = "none";
+    hook_hide.style.display = "none";
+    hook_show.style.display = "flex";
+    if (moveFocus) {
+        hook_show.querySelector(".project-image-button").focus({preventScroll: true});
     }
-    else{
-        hook_hide.style.display = "none";
-        hook_show.style.display = "flex";
-    }
-
 }
 
 function click_recent(input_list, title_string){

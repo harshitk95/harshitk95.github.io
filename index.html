@@ -13,35 +13,34 @@
     <link rel="stylesheet" href="style_experience.css?rnd=3">
     <link rel="stylesheet" href="style_home.css?rnd=1">
     <link rel="stylesheet" href="style_book.css?rnd=2">
-    <script type="text/javascript" src="main.js"></script>
+    <script type="text/javascript" src="main.js?rnd=2"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
     <link rel="shortcut icon" type="image/x-icon" href="favicon.png" />
+    <link rel="stylesheet" href="style_layout.css?rnd=1">
 </head>
 
 <body>
-    <div class="logo">
-        <a href="personal/personal.html"><img src="images/logo_indark.png" alt="logo" width="30px"></a>
-        <p>work</p>
-    </div>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <nav class="site-switch" aria-label="Site sections">
+            <a href="index.html" aria-current="true">Work</a>
+            <a href="personal/personal.html">Life</a>
+        </nav>
+        <nav class="navcontent" aria-label="Work navigation">
+            <a href="experience.html"><span class="navlogo"><img alt="" aria-hidden="true" src="images/experience_green.png" width="20px" height="20px"></span> <span class="navnum">01.</span> <span class="navtitle">experience</span></a>
+            <a href="projects.html"><span class="navlogo"><img alt="" aria-hidden="true" src="images/projects_green.png" width="20px" height="20px"></span><span class="navnum">02.</span> <span class="navtitle">projects</span></a>
+            <a href="publications.html"><span class="navlogo"><img alt="" aria-hidden="true" src="images/publications_green.png" width="20px" height="20px"></span><span class="navnum">03.</span> <span class="navtitle">publications</span></a>
+            <a href="#footId" onclick="blink()"><span class="navlogo"><img alt="" aria-hidden="true" src="images/contact_green.png" width="20px" height="20px"></span><span class="navnum">04.</span> <span class="navtitle">contact</span></a>
+        </nav>
+    </header>
 
-    <div class="navcontent">
-        <a href="experience.html"><span class="navlogo"><img src="images/experience_green.png" width="20px" height="20px"></span> <span class="navnum">01.</span> <span class="navtitle">experience</span></a>
-        <a href="projects.html"><span class="navlogo"><img src="images/projects_green.png" width="20px" height="20px"></span><span class="navnum">02.</span> <span class="navtitle">projects</span></a>
-        <a href="publications.html"><span class="navlogo"><img src="images/publications_green.png" width="20px" height="20px"></span><span class="navnum">03.</span> <span class="navtitle">publications</span></a>
-        <a href="#footId" onclick="blink()"><span class="navlogo"><img src="images/contact_green.png" width="20px" height="20px"></span><span class="navnum">04.</span> <span class="navtitle">contact</span></a>
-    </div>
-
-    <div class="topBack"></div>
-
-    <div id="small_name">Harshit Khurana</div>
-
-<main class="home-wrap">
+<main id="main-content" class="home-wrap site-main" tabindex="-1">
 
         <!-- ================= HERO ================= -->
         <header class="home-hero">
             <p class="home-hello">Hello, I am</p>
             <div class="home-name" id="name">
-                <h1>Harshit</h1><h1>Khurana</h1>
+                <h1>Harshit Khurana</h1>
             </div>
             <p class="home-role">Robotics Researcher at
                 <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-cambridge/" target="_blank">MSR Cambridge</a>

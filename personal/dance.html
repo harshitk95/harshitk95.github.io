@@ -8,27 +8,28 @@
     <link rel="stylesheet" href="style_personal.css?rnd=16">
     <link rel="stylesheet" href="style_personal_modern.css?rnd=2">
     <link rel="stylesheet" href="../style_book.css?rnd=2">
-    <script type="text/javascript" src="../main.js"></script>
+    <script type="text/javascript" src="../main.js?rnd=2"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
     <link rel="shortcut icon" type="image/x-icon" href="../favicon.png" />
+    <link rel="stylesheet" href="../style_layout.css?rnd=1">
 </head>
 
 <body>
-    <div class="logo" style="translate: 0 0.2rem">
-        <a href="personal.html"><img src="../images/logo_perso_internal.png" alt="logo" width="25px"></a>
-        <p style="letter-spacing: 0.15rem">life</p>
-    </div>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <nav class="site-switch" aria-label="Site sections">
+            <a href="../index.html">Work</a>
+            <a href="personal.html" aria-current="true">Life</a>
+        </nav>
+        <nav class="navcontent" aria-label="Life navigation">
+            <a href="personal.html"><span class="navlogo"><img alt="" aria-hidden="true" src="../images/home.png" width="25px" height="25px"></span> <span class="navnum">01.</span> <span class="navtitle">home</span></a>
+            <a href="hobbies.html"><span class="navlogo"><img alt="" aria-hidden="true" src="../images/hobbies.png" width="25px" height="25px"></span> <span class="navnum">02.</span> <span class="navtitle">hobbies</span></a>
+            <a href="blog.html"><span class="navlogo"><img alt="" aria-hidden="true" src="../images/recent.png" width="25px" height="25px"></span> <span class="navnum">03.</span> <span class="navtitle">blog</span></a>
+            <a href="ideas.html" onclick="blink()"><span class="navlogo"><img alt="" aria-hidden="true" src="../images/project.png" width="25px" height="25px"></span> <span class="navnum">04.</span> <span class="navtitle">ideas</span></a>
+        </nav>
+    </header>
 
-    <div class="navcontent">
-        <a href="personal.html"><span class="navlogo"><img src="../images/home.png" width="25px" height="25px"></span> <span class="navnum">01.</span> <span class="navtitle">home</span></a>
-        <a href="hobbies.html"><span class="navlogo"><img src="../images/hobbies.png" width="25px" height="25px"></span> <span class="navnum">02.</span> <span class="navtitle">hobbies</span></a>
-        <a href="blog.html"><span class="navlogo"><img src="../images/recent.png" width="25px" height="25px"></span> <span class="navnum">03.</span> <span class="navtitle">blog</span></a>
-        <a href="ideas.html" onclick="blink()"><span class="navlogo"><img src="../images/project.png" width="25px" height="25px"></span> <span class="navnum">04.</span> <span class="navtitle">ideas</span></a>
-    </div>
-
-    <div class="topBack"></div>
-
-<main class="p-wrap">
+<main id="main-content" class="p-wrap site-main" tabindex="-1">
 
         <header class="p-hero">
             <p class="p-eyebrow">Movement &amp; Music</p>
@@ -41,7 +42,7 @@
             <div class="p-videos">
 
                 <article class="p-video-card">
-                    <p class="p-video-title">New Year's Jam 2025/2026</p>
+                    <h2 class="p-video-title">New Year's Jam 2025/2026</h2>
                     <div class="p-video-body">
                         <div class="p-video-frame">
                             <iframe src="https://www.youtube.com/embed/98Ih3b8a6L4" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="New Year's Jam 2025/2026 — Mix and Match Finals"></iframe>
@@ -53,7 +54,7 @@
                 </article>
 
                 <article class="p-video-card">
-                    <p class="p-video-title">Boogie Swing Shot 2024</p>
+                    <h2 class="p-video-title">Boogie Swing Shot 2024</h2>
                     <div class="p-video-body">
                         <div class="p-video-frame">
                             <video src="media/boogie-swing-shot-2024.mp4" controls playsinline preload="metadata" aria-label="Boogie Swing Shot 2024"></video>
@@ -66,7 +67,7 @@
                 </article>
 
                 <article class="p-video-card">
-                    <p class="p-video-title">Mood For Swing 2024</p>
+                    <h2 class="p-video-title">Mood For Swing 2024</h2>
                     <div class="p-video-body">
                         <div class="p-video-frame">
                             <iframe src="https://www.youtube.com/embed/hnfX6e1QmlQ?si=8gIuCGthma5logya" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Mood for Swing 2024 - Mix and Match Finals"></iframe>
@@ -79,7 +80,7 @@
                 </article>
 
                 <article class="p-video-card">
-                    <p class="p-video-title">Lyon Swing Festival 2022</p>
+                    <h2 class="p-video-title">Lyon Swing Festival 2022</h2>
                     <div class="p-video-body">
                         <div class="p-video-frame">
                             <iframe src="https://www.youtube.com/embed/4NpV92Y8Khg?si=yqgbSSCH916VYd75" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Lyon Swing Festival 2022"></iframe>

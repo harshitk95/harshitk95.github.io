@@ -9,27 +9,29 @@
   <link rel="stylesheet" href="style_experience.css?rnd=3">
   <link rel="stylesheet" href="style_projects_cards.css?rnd=3">
   <link rel="stylesheet" href="style_book.css?rnd=2">
-  <script type="text/javascript" src="main.js"></script>
+  <script type="text/javascript" src="main.js?rnd=2"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
   <link rel="shortcut icon" type="image/x-icon" href="favicon.png" />
+  <link rel="stylesheet" href="style_layout.css?rnd=1">
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <div class="logo" style="translate: 0 0.2rem">
-    <a href="index.html"><img src="images/logo_indark_internal.png" alt="logo" width="30px"></a>
-  </div>
+    <header class="site-header">
+        <nav class="site-switch" aria-label="Site sections">
+            <a href="index.html" aria-current="true">Work</a>
+            <a href="personal/personal.html">Life</a>
+        </nav>
+        <nav class="navcontent" aria-label="Work navigation">
+            <a href="index.html"><span class="navlogo"><img alt="" aria-hidden="true" src="images/home_green.png" width="20px" height="20px"></span><span class="navnum">01.</span> <span class="navtitle">home</span></a>
+            <a href="experience.html"><span class="navlogo"><img alt="" aria-hidden="true" src="images/experience_green.png" width="20px" height="20px"></span> <span class="navnum">01.</span> <span class="navtitle">experience</span></a>
+            <a href="publications.html"><span class="navlogo"><img alt="" aria-hidden="true" src="images/publications_green.png" width="20px" height="20px"></span><span class="navnum">03.</span> <span class="navtitle">publications</span></a>
+            <a href="index.html#footId"><span class="navlogo"><img alt="" aria-hidden="true" src="images/contact_green.png" width="20px" height="20px"></span><span class="navnum">04.</span> <span class="navtitle">contact</span></a>
+        </nav>
+    </header>
 
-  <div class="navcontent">
-    <a href="index.html"><span class="navlogo"><img src="images/home_green.png" width="20px" height="20px"></span><span class="navnum">01.</span> <span class="navtitle">home</span></a>
-    <a href="experience.html"><span class="navlogo"><img src="images/experience_green.png" width="20px" height="20px"></span> <span class="navnum">01.</span> <span class="navtitle">experience</span></a>
-    <a href="publications.html"><span class="navlogo"><img src="images/publications_green.png" width="20px" height="20px"></span><span class="navnum">03.</span> <span class="navtitle">publications</span></a>
-    <a href="index.html#footId"><span class="navlogo"><img src="images/contact_green.png" width="20px" height="20px"></span><span class="navnum">04.</span> <span class="navtitle">contact</span></a>
-  </div>
-
-  <div class="topBack"></div>
-
-<div class="content">
+<main id="main-content" class="content site-main" tabindex="-1">
     <header class="exp-hero">
       <p class="exp-eyebrow">Research &amp; Engineering</p>
       <h1 class="exp-title">Projects</h1>
@@ -47,14 +49,14 @@
 
 
         <div class="project_cover">
-          <p class="project_title"><a href="standalone/whole-body-hitting/index.html">Hitting with different joints of a manipulator</a></p>
+          <h2 class="project_title"><a href="standalone/whole-body-hitting/index.html">Hitting with different joints of a manipulator</a></h2>
           <div class="project">
             <div class="project_image" id="iam_1" style="display: flex;">
-              <img src="resources/figures/Whole Body Hitting/proof_concept_1.png" alt="iam" onclick="project_image_click('iam_1', 'iam_2')">
+              <button type="button" class="project-image-button" aria-label="Show impact image (2 of 2)" aria-controls="iam_2" onclick="project_image_click('iam_1', 'iam_2')"><img src="resources/figures/Whole Body Hitting/proof_concept_1.png" alt="Diagram of a robot arm approaching an object for a whole-body hit"></button>
               <p></p>
             </div>
             <div class="project_image" id="iam_2" style="display: none;">
-              <img src="resources/figures/Whole Body Hitting/proof_concept_2.png" alt="iam" onclick="project_image_click('iam_2', 'iam_1')">
+              <button type="button" class="project-image-button" aria-label="Show approach image (1 of 2)" aria-controls="iam_1" onclick="project_image_click('iam_2', 'iam_1')"><img src="resources/figures/Whole Body Hitting/proof_concept_2.png" alt="Diagram showing a whole-body hit and the resulting object displacement"></button>
               <p></p>
             </div>
             <!-- <div class="project_image" id="ecarp2" style="display: none;">
@@ -97,10 +99,10 @@
         
 
         <div class="project_cover">
-          <p class="project_title"><a href="standalone/air-hockey-dual-arm/index.html">Automated Air Hockey Inspired Dual Arm Hitting Framework</a></p>
+          <h2 class="project_title"><a href="standalone/air-hockey-dual-arm/index.html">Automated Air Hockey Inspired Dual Arm Hitting Framework</a></h2>
           <div class="project">
             <div class="project_image" id="hockey_1" style="display: flex;">
-              <img src="resources/figures/Airhockey_Golf/experimental_setup.png" alt="ecarp">
+              <img src="resources/figures/Airhockey_Golf/experimental_setup.png" alt="Dual-arm experimental setup for collecting object-hitting data">
               <p></p>
             </div>
             <!-- <div class="project_image" id="ecarp2" style="display: none;">
@@ -141,10 +143,10 @@
 
 
         <div class="project_cover">
-          <p class="project_title"><a href="standalone/motion-planning-flux/index.html">Repeatable Motion Generation for a robot to hit an object</a></p>
+          <h2 class="project_title"><a href="standalone/motion-planning-flux/index.html">Repeatable Motion Generation for a robot to hit an object</a></h2>
           <div class="project">
             <div class="project_image" id="flux_1" style="display: flex;">
-              <img src="resources/figures/Motion Planning and Inertia Based Control/image_concept.png" alt="flux">
+              <img src="resources/figures/Motion Planning and Inertia Based Control/image_concept.png" alt="Diagram of the hitting-flux manipulation task">
               <p></p>
             </div>
             <!-- <div class="project_image" id="ecarp2" style="display: none;">
@@ -187,18 +189,18 @@
 
 
         <div class="project_cover">
-          <p class="project_title"><a href="standalone/learning-to-hit/index.html">Learning to Hit through Dynamical Systems</a></p>
+          <h2 class="project_title"><a href="standalone/learning-to-hit/index.html">Learning to Hit through Dynamical Systems</a></h2>
           <div class="project">
             <div class="project_image" id="learn_1" style="display: flex;">
-              <img src="resources/figures/Learning to Hit/EPFL_box_approach.png" alt="learn" onclick="project_image_click('learn_1', 'learn_2')">
+              <button type="button" class="project-image-button" aria-label="Show impact image (2 of 3)" aria-controls="learn_2" onclick="project_image_click('learn_1', 'learn_2')"><img src="resources/figures/Learning to Hit/EPFL_box_approach.png" alt="Robot arm approaching a box before a strike"></button>
               <p></p>
             </div>
             <div class="project_image" id="learn_2" style="display: none;">
-              <img src="resources/figures/Learning to Hit/EPFL_box_hit.png" alt="learn" onclick="project_image_click('learn_2', 'learn_3')">
+              <button type="button" class="project-image-button" aria-label="Show resulting object motion (3 of 3)" aria-controls="learn_3" onclick="project_image_click('learn_2', 'learn_3')"><img src="resources/figures/Learning to Hit/EPFL_box_hit.png" alt="Robot arm striking the box"></button>
               <p></p>
             </div>
             <div class="project_image" id="learn_3" style="display: none;">
-              <img src="resources/figures/Learning to Hit/EPFL_box_motion.png" alt="learn" onclick="project_image_click('learn_3', 'learn_1')">
+              <button type="button" class="project-image-button" aria-label="Show approach image (1 of 3)" aria-controls="learn_1" onclick="project_image_click('learn_3', 'learn_1')"><img src="resources/figures/Learning to Hit/EPFL_box_motion.png" alt="Box moving across the table after the robot&#x27;s strike"></button>
               <p></p>
             </div>
             <!-- <div class="project_image" id="ecarp2" style="display: none;">
@@ -470,8 +472,7 @@
 
       <!-- </div> -->
       <div class="desktop_spacer"></div>
-    </div>
-  </div>
+</main>
 
   <!-- <footer id="footId_pub">
     <p><span style="color: var(--halycon);">Designed by:</span> durgesh.salunkhe</p>

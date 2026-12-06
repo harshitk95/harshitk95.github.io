@@ -5,15 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hitting with different joints of a manipulator - Harshit Khurana</title>
   <meta name="description" content="Impact-aware non-prehensile manipulation by hitting with links other than the end-effector to exploit higher effective inertia.">
-  <link rel="stylesheet" href="style.css?rnd=2">
+  <link rel="stylesheet" href="style.css?rnd=3">
 </head>
 <body>
-  <div class="topbar">
-    <a class="home-link" href="/">&larr; Harshit Khurana</a>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+  <nav class="topbar" aria-label="Project navigation">
+    <a class="home-link" href="/" aria-current="true">Work</a>
+    <a href="/personal/personal.html">Life</a>
     <a href="/projects.html">all projects</a>
-  </div>
+  </nav>
 
-  <div class="wrap">
+  <main id="main-content" class="wrap" tabindex="-1">
     <p class="eyebrow">Impact-Aware Manipulation</p>
     <h1>Hitting with different joints of a manipulator</h1>
     <p class="sub">Extending non-prehensile hitting beyond the end-effector, using any link of the arm to exploit its higher effective inertia.</p>
@@ -25,20 +27,20 @@
     </div>
 
     <div class="card prose">
-      <h3>The idea</h3>
+      <h2>The idea</h2>
       <p>Humans don't only push objects with their fingertips - we use elbows, forearms and the backs of our hands. This paper extends the robot skill of <span class="term">manipulation through hitting</span> in the same spirit: instead of always striking with the end-effector, the robot makes contact using <span class="term">other links along its kinematic chain</span>. Because a robot's effective inertia is higher at joints closer to its base, hitting with those links lets it move <span class="term">heavier objects</span> than an end-effector strike could.</p>
 
-      <h3>Why inertia matters</h3>
+      <h2>Why inertia matters</h2>
       <p>The work builds on <span class="term">hitting flux</span> - a scaled post-impact object speed derived from collision mechanics that couples the robot's directional effective inertia (&lambda;<sub>h</sub>), its contact speed and the object mass. Since a link's effective inertia depends on the configuration of the joints <em>before</em> it in the chain, the joints ahead of a chosen hitting link can be rearranged to raise the inertia at the contact point - without changing that link's Cartesian velocity.</p>
 
-      <h3>Method</h3>
+      <h2>Method</h2>
       <ul>
         <li><span class="term">Hitting-joint selection:</span> a maximum-flux analysis (a linear program under joint-velocity limits) predicts which joint delivers the strongest hit for a given object and location.</li>
         <li><span class="term">Impact-posture generation:</span> inverse kinematics places the chosen link at the object, while a null-space objective orients the remaining joints to maximise directional inertia in the hitting direction.</li>
         <li><span class="term">Desired-inertia tracking:</span> a per-control-loop quadratic program (OSQP in PyBullet) computes the next feasible joint velocities under flux and joint limits, feeding a smooth reference inertia into the arm's inertia-regulating controller.</li>
       </ul>
 
-      <h3>Results</h3>
+      <h2>Results</h2>
       <p>On a simulated 7-DoF KUKA LBR iiwa, focusing on joints 5, 6 and 7, a well-chosen link produces markedly stronger hits: the directional inertia when striking with <span class="term">joint 6 (3.9&nbsp;kg) is roughly 56% higher</span> than with joint 7 (2.5&nbsp;kg), letting the robot impart more momentum to the same object. This is preliminary work; ongoing extensions learn a distribution over feasible hitting configurations to warm-start the optimisation.</p>
     </div>
 
@@ -46,9 +48,9 @@
 
     <h2>Gallery</h2>
     <div class="gallery">
-      <div class="media"><img src="assets/media/proof_concept_1.png" alt="proof of concept"><p>Proof of concept - approach</p></div>
-      <div class="media"><img src="assets/media/proof_concept_2.png" alt="proof of concept"><p>Proof of concept - impact</p></div>
-      <div class="media"><img src="assets/media/kuka_joints.png" alt="kuka joints"><p>Candidate hitting joints (5, 6, 7)</p></div>
+      <div class="media"><img src="assets/media/proof_concept_1.png" alt="Diagram of a robot arm approaching an object for a whole-body hit"><p>Proof of concept - approach</p></div>
+      <div class="media"><img src="assets/media/proof_concept_2.png" alt="Diagram showing a whole-body hit and the resulting object displacement"><p>Proof of concept - impact</p></div>
+      <div class="media"><img src="assets/media/kuka_joints.png" alt="KUKA robot arm with candidate hitting joints 5, 6 and 7 marked"><p>Candidate hitting joints (5, 6, 7)</p></div>
       <div class="media"><video controls preload="metadata" poster="assets/media/proof_concept_1.png"><source src="assets/media/hit%20with%20ee.m4v" type="video/mp4"></video><p>Hitting with the end-effector</p></div>
       <div class="media"><video controls preload="metadata" poster="assets/media/proof_concept_2.png"><source src="assets/media/hit%20with%20joint%206.m4v" type="video/mp4"></video><p>Hitting with joint 6 - higher inertia</p></div>
       <div class="media"><video controls preload="metadata" poster="assets/media/kuka_joints.png"><source src="assets/media/Different_joint_hitting_WS.m4v" type="video/mp4"></video><p>Reachable workspace across joints</p></div>
@@ -67,7 +69,7 @@
         <p class="pub-authors">Harshit Khurana</p>
       </a>
     </div>
-  </div>
+  </main>
 
   <footer>
     <p>Part of <a href="/projects.html">Harshit Khurana's project portfolio</a> · EPFL LASA</p>

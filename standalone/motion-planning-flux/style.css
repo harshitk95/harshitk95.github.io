@@ -12,6 +12,8 @@
     --text: #b6c0d4;
     --card: rgba(255, 255, 255, 0.03);
     --border: rgba(255, 255, 255, 0.08);
+    --card-radius: 14px;
+    --card-padding: clamp(1.1rem, 1.6vw, 1.8rem);
 }
 
 * { box-sizing: border-box; font-family: 'EB Garamond', Georgia, serif; }
@@ -26,26 +28,48 @@ body {
 }
 
 .wrap {
-    max-width: 1000px;
+    width: 94%;
+    max-width: 120rem;
     margin: 0 auto;
-    padding: 3.5rem 6vw 5rem;
+    padding: 3.5rem clamp(0.5rem, 2vw, 2rem) 5rem;
+    overflow-wrap: anywhere;
 }
 
 /* ---------- top bar ---------- */
 .topbar {
     display: flex;
-    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
     align-items: center;
-    max-width: 1000px;
+    width: 94%;
+    max-width: 120rem;
     margin: 0 auto;
-    padding: 1.4rem 6vw 0;
+    padding: 1rem clamp(0.5rem, 2vw, 2rem) 0;
     font-family: 'PT Mono', monospace;
     font-size: 0.85rem;
 }
 
-.topbar a { color: var(--muted); text-decoration: none; transition: color 0.2s ease; }
+.topbar a { display: inline-flex; align-items: center; min-height: 44px; padding: 0.5rem; color: var(--muted); text-decoration: none; transition: color 0.2s ease; }
 .topbar a:hover { color: var(--halycon); }
 .topbar .home-link { color: var(--halycon); }
+
+a:focus-visible, [tabindex]:focus-visible {
+    outline: 3px solid var(--halycon);
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: fixed;
+    top: 0.5rem;
+    left: 1rem;
+    z-index: 20;
+    padding: 0.8rem 1rem;
+    background: #000;
+    color: #fff;
+    transform: translateY(-200%);
+}
+
+.skip-link:focus { transform: translateY(0); }
 
 /* ---------- hero ---------- */
 .eyebrow {
@@ -90,7 +114,9 @@ h2 {
 
 h3 { font-family: 'Libre Baskerville', Georgia, serif; font-size: 1.2rem; color: #fff; margin: 1.8rem 0 0.7rem; }
 
-.prose p, .prose li { font-size: 1.2rem; line-height: 1.75; color: var(--text); font-weight: 400; }
+.prose p, .prose li { font-size: 1.2rem; line-height: 1.7; color: var(--text); font-weight: 400; }
+.prose p, .prose ul { width: 100%; max-width: none; }
+.prose h2 { font-size: 1.2rem; margin: 1.8rem 0 0.7rem; padding: 0; border: 0; }
 .prose p { margin: 0 0 1rem; }
 .prose ul { padding-left: 1.2rem; margin: 0 0 1rem; }
 .prose li { margin-bottom: 0.5rem; }
@@ -99,17 +125,17 @@ h3 { font-family: 'Libre Baskerville', Georgia, serif; font-size: 1.2rem; color:
 
 .card {
     background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 1.8rem 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: var(--card-radius);
+    padding: var(--card-padding);
 }
 
 /* ---------- note ---------- */
 .note {
-    border-left: 3px solid rgba(0, 238, 182, 0.45);
+    border: 1px solid rgba(0, 238, 182, 0.45);
     background: rgba(0, 238, 182, 0.04);
-    border-radius: 0 10px 10px 0;
-    padding: 0.9rem 1.2rem;
+    border-radius: var(--card-radius);
+    padding: var(--card-padding);
     margin: 0 0 1.6rem;
 }
 .note p { margin: 0; color: var(--muted); font-size: 0.95rem; line-height: 1.6; }
@@ -135,13 +161,14 @@ h3 { font-family: 'Libre Baskerville', Georgia, serif; font-size: 1.2rem; color:
 /* ---------- gallery ---------- */
 .gallery {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
     gap: 1.2rem;
 }
 .media {
     background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: var(--card-radius);
+    padding: var(--card-padding);
     overflow: hidden;
     transition: transform 0.25s ease, border-color 0.25s ease;
 }
@@ -155,9 +182,9 @@ h3 { font-family: 'Libre Baskerville', Georgia, serif; font-size: 1.2rem; color:
     display: block;
     text-decoration: none;
     background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 1.2rem 1.4rem;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: var(--card-radius);
+    padding: var(--card-padding);
     transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
 }
 .pub:hover { transform: translateY(-3px); border-color: rgba(0, 238, 182, 0.35); background: rgba(0, 238, 182, 0.05); }
@@ -167,9 +194,10 @@ h3 { font-family: 'Libre Baskerville', Georgia, serif; font-size: 1.2rem; color:
 
 /* ---------- footer ---------- */
 footer {
-    max-width: 1000px;
+    width: 94%;
+    max-width: 120rem;
     margin: 0 auto;
-    padding: 2rem 6vw 3rem;
+    padding: 2rem clamp(0.5rem, 2vw, 2rem) 3rem;
     border-top: 1px solid var(--border);
     font-family: 'PT Mono', monospace;
     font-size: 0.82rem;

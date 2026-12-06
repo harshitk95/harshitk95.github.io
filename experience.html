@@ -6,27 +6,29 @@
   <link rel="stylesheet" href="style.css?rnd=18">
   <link rel="stylesheet" href="style_experience.css?rnd=3">
   <link rel="stylesheet" href="style_book.css?rnd=2">
-  <script type="text/javascript" src="main.js"></script>
+  <script type="text/javascript" src="main.js?rnd=2"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
   <link rel="shortcut icon" type="image/x-icon" href="favicon.png" />
+  <link rel="stylesheet" href="style_layout.css?rnd=1">
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
 
-<div class="logo" style="translate: 0 0.2rem">
-  <a href="index.html"><img src="images/logo_indark_internal.png" alt="logo" width="30px"></a>
-</div>
+    <header class="site-header">
+        <nav class="site-switch" aria-label="Site sections">
+            <a href="index.html" aria-current="true">Work</a>
+            <a href="personal/personal.html">Life</a>
+        </nav>
+        <nav class="navcontent" aria-label="Work navigation">
+            <a href="index.html"><span class="navlogo"><img alt="" aria-hidden="true" src="images/home_green.png" width="20px" height="20px"></span> <span class="navnum">01.</span> <span class="navtitle">home</span></a>
+            <a href="projects.html"><span class="navlogo"><img alt="" aria-hidden="true" src="images/projects_green.png" width="20px" height="20px"></span><span class="navnum">02.</span> <span class="navtitle">projects</span></a>
+            <a href="publications.html"><span class="navlogo"><img alt="" aria-hidden="true" src="images/publications_green.png" width="20px" height="20px"></span><span class="navnum">03.</span> <span class="navtitle">publications</span></a>
+            <a href="index.html#footId"><span class="navlogo"><img alt="" aria-hidden="true" src="images/contact_green.png" width="20px" height="20px"></span><span class="navnum">04.</span> <span class="navtitle">contact</span></a>
+        </nav>
+    </header>
 
-<div class="navcontent">
-  <a href="index.html"><span class="navlogo"><img src="images/home_green.png" width="20px" height="20px"></span> <span class="navnum">01.</span> <span class="navtitle">home</span></a>
-  <a href="projects.html"><span class="navlogo"><img src="images/projects_green.png" width="20px" height="20px"></span><span class="navnum">02.</span> <span class="navtitle">projects</span></a>
-  <a href="publications.html"><span class="navlogo"><img src="images/publications_green.png" width="20px" height="20px"></span><span class="navnum">03.</span> <span class="navtitle">publications</span></a>
-  <a href="index.html#footId"><span class="navlogo"><img src="images/contact_green.png" width="20px" height="20px"></span><span class="navnum">04.</span> <span class="navtitle">contact</span></a>
-</div>
-
-<div class="topBack"></div>
-
-<main class="exp-wrap">
+<main id="main-content" class="exp-wrap site-main" tabindex="-1">
 
   <header class="exp-hero">
     <p class="exp-eyebrow">Academic &amp; Professional Journey</p>
@@ -197,17 +199,10 @@
       <p class="skills-label">CAD &amp; Design</p>
       <div class="chips">
         <span class="chip">Autodesk Inventor</span>
-        <span class="chip">CATIA + DELMIA</span>
         <span class="chip">SolidWorks</span>
       </div>
     </div>
 
-    <div class="skills-group">
-      <p class="skills-label">Graphics</p>
-      <div class="chips">
-        <span class="chip"><a href="https://www.manim.community/" target="_blank">manim</a></span>
-      </div>
-    </div>
   </section>
 
 </main>
