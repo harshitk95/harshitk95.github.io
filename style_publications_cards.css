@@ -128,6 +128,12 @@
     color: #8892b0;
 }
 
+.content .paper_description .resource-note {
+    margin-top: 0.6rem;
+    font-size: 1rem;
+    text-align: left;
+}
+
 /* ---------- abstract ---------- */
 .content .abstract p {
     font-size: 0.92rem;
