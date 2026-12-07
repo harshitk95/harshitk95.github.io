@@ -11,7 +11,7 @@
     <script type="text/javascript" src="main.js?rnd=2"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1"/>
     <link rel="shortcut icon" type="image/x-icon" href="favicon.png"/>
-    <link rel="stylesheet" href="style_layout.css?rnd=1">
+    <link rel="stylesheet" href="style_layout.css?rnd=2">
 </head>
 
 <body>
@@ -22,17 +22,11 @@
             <a href="personal/personal.html">Life</a>
         </nav>
         <nav class="navcontent" aria-label="Work navigation">
-            <a href="index.html"><span class="navlogo"><img alt="" aria-hidden="true" src="images/home_green.png" width="20px" height="20px"></span><span
-            class="navnum">01.</span> <span class="navtitle">home</span></a>
-            <a href="experience.html"><span class="navlogo"><img alt="" aria-hidden="true" src="images/experience_green.png" width="20px"
-            height="20px"></span> <span class="navnum">01.</span> <span
-            class="navtitle">experience</span></a>
-            <a href="projects.html"><span class="navlogo"><img alt="" aria-hidden="true" src="images/projects_green.png" width="20px"
-            height="20px"></span><span class="navnum">03.</span> <span
-            class="navtitle">projects</span></a>
-            <a href="index.html#footId"><span class="navlogo"><img alt="" aria-hidden="true" src="images/contact_green.png" width="20px"
-            height="20px"></span><span
-            class="navnum">04.</span> <span class="navtitle">contact</span></a>
+            <a href="index.html"><span class="navlogo"><img src="images/home_green.png" alt="" aria-hidden="true" width="20" height="20"></span> <span class="navnum" aria-hidden="true">01.</span> <span class="navtitle">home</span></a>
+            <a href="experience.html"><span class="navlogo"><img src="images/experience_green.png" alt="" aria-hidden="true" width="20" height="20"></span> <span class="navnum" aria-hidden="true">02.</span> <span class="navtitle">experience</span></a>
+            <a href="projects.html"><span class="navlogo"><img src="images/projects_green.png" alt="" aria-hidden="true" width="20" height="20"></span> <span class="navnum" aria-hidden="true">03.</span> <span class="navtitle">projects</span></a>
+            <a href="publications.html" aria-current="page"><span class="navlogo"><img src="images/publications_green.png" alt="" aria-hidden="true" width="20" height="20"></span> <span class="navnum" aria-hidden="true">04.</span> <span class="navtitle">publications</span></a>
+            <a href="index.html#footId"><span class="navlogo"><img src="images/contact_green.png" alt="" aria-hidden="true" width="20" height="20"></span> <span class="navnum" aria-hidden="true">05.</span> <span class="navtitle">contact</span></a>
         </nav>
     </header>
 
@@ -45,6 +39,40 @@
 
     <div class="publications" id="publication">
         <!-- was: style="display: none;" -->
+
+        <div class="year_block year26">
+            <div class="year">
+                <p>2026</p>
+            </div>
+            <div class="paper last_paper">
+                <div class="paper_description">
+                    <div class="action_row">
+                        <a class="publication-action" href="https://harshitk95.github.io/chopstick-cable-parting/#bibtex" target="_blank" rel="noopener" title="Citation on the project website"><img src="images/icon_cite_dark.png" alt="" aria-hidden="true"><span>Citation</span></a>
+                        <a class="publication-action" href="https://harshitk95.github.io/chopstick-cable-parting/paper.pdf" target="_blank" rel="noopener" title="Read the paper (PDF)"><img src="images/icon_download_dark.png" alt="" aria-hidden="true"><span>PDF</span></a>
+                        <button class="publication-action" type="button" aria-controls="chopstick_abstract" aria-expanded="false" aria-label="Show or hide abstract: Chopstick-Inspired Non-Prehensile Manipulation for Datacenter Automation" onclick="abstractClick('chopstick_abstract', this)"><img src="images/icon_abstract_dark.png" alt="" aria-hidden="true"><span>Abstract</span></button>
+                    </div>
+                    <div class="paper_title" id="pub-chopstick-cable-parting">
+                        <h2 class="paper_heading">Chopstick-Inspired Non-Prehensile Manipulation for Datacenter Automation</h2>
+                        <p class="authors"><ins>H. Khurana</ins>, E. Hogg, F. Hong, I. Sarantopoulos, F. Otto,
+                            I. Andrussow, H. Williams, T. Deegan, D. Sweeney, A. Chatzieleftheriou<br>
+                            Project paper, 2026</p>
+                    </div>
+                </div>
+                <div id="chopstick_abstract" hidden class="abstract">
+                    <p>
+                        Automating repair and maintenance tasks in datacenters requires robots to operate in dense cable environments
+                        where overlapping cables occlude target components and must be displaced without damage. Traditional prehensile
+                        approaches are impractical here due to the difficulty of isolating individual cables and the risk of entanglement.
+                        We present a non-prehensile cable parting approach using a chopstick-inspired tool that slides between cables and
+                        creates localized clearance around a target transceiver port. The tool and motion primitives are designed to enable
+                        safe cable displacement without explicit force sensing or cable-specific planning. We evaluate the approach across
+                        randomized cable configurations in both a MuJoCo physics simulation and real-world experiments using a dual-arm
+                        UR5e system, where one arm declutters cables and a second arm inserts a transceiver into the cleared port.
+                        Successful end-to-end transceiver insertion is achieved in the integrated multi-robot pipeline.
+                    </p>
+                </div>
+            </div>
+        </div>
         
         <div class="year_block year25">
             <div class="year">
@@ -55,12 +83,9 @@
                 <div class="paper_description">
                     <div>
                         <div class="action_row" id="iros25paper">
-                            <a href="https://infoscience.epfl.ch/entities/publication/9d65ab43-0217-4f59-9ebc-0420c3caeb7c" target="_blank" rel="noopener" title="Citation on EPFL Infoscience"><img
-                                    src="images/icon_cite_dark.png" alt="Citation on EPFL Infoscience"></a>
-                            <a href="https://doi.org/10.1109/IROS60139.2025.11247132" target="_blank" rel="noopener" title="Read on the publisher's website"><img
-                                    src="images/web_internet.png" alt="Publisher page"></a>
-                            <a href="https://infoscience.epfl.ch/entities/publication/9d65ab43-0217-4f59-9ebc-0420c3caeb7c" target="_blank" rel="noopener" title="Read the abstract on EPFL Infoscience"><img src="images/icon_abstract_dark.png"
-                                                                               alt="Abstract on EPFL Infoscience"></a>
+                            <a class="publication-action" href="https://infoscience.epfl.ch/entities/publication/9d65ab43-0217-4f59-9ebc-0420c3caeb7c" target="_blank" rel="noopener" title="Citation on EPFL Infoscience"><img aria-hidden="true" src="images/icon_cite_dark.png" alt=""><span>Citation</span></a>
+                            <a class="publication-action" href="https://doi.org/10.1109/IROS60139.2025.11247132" target="_blank" rel="noopener" title="Read on the publisher's website"><img aria-hidden="true" src="images/web_internet.png" alt=""><span>Publisher</span></a>
+                            <button class="publication-action" type="button" aria-controls="iros25_abstract" aria-expanded="false" aria-label="Show or hide abstract: Efficient Hitting with different links of a Redundant Robotic Manipulator" onclick="abstractClick('iros25_abstract', this)"><img src="images/icon_abstract_dark.png" alt="" aria-hidden="true"><span>Abstract</span></button>
                         </div>
                     </div>
 
@@ -72,6 +97,17 @@
                         <p class="resource-note">Publisher access; an open-access PDF is not linked here.</p>
                     </div>
                 </div>
+                <div id="iros25_abstract" hidden class="abstract">
+                    <p>
+                        This paper builds up the skill of impact aware non prehensile manipulation through a hitting motion of a redundant
+                        robot arm by allowing it to come in contact with the environment with the appropriate link according to the requirements
+                        of the hitting task. In tasks where directional effective inertia of a robot is important at the contact point, it is useful
+                        to understand inertia at different links, so as to select the appropriate link. Hitting with those links allows us to manipulate
+                        a wider range of object masses since the robot effective inertia is different at different links. We propose a learning based
+                        methodology for selecting a hitting link based on the hitting task specifications, impact posture generation for the robot
+                        and an automated generation of desired directional inertia values throughout the hitting motion.
+                    </p>
+                </div>
             </div>
 
 
@@ -80,12 +116,9 @@
                 <div class="paper_description">
                     <div>
                         <div class="action_row" id="ral25paper">
-                            <a href="https://infoscience.epfl.ch/entities/publication/61734b8f-fee8-400f-a17f-a9c619bf64c9" target="_blank" rel="noopener" title="Citation on EPFL Infoscience"><img
-                                    src="images/icon_cite_dark.png" alt="Citation on EPFL Infoscience"></a>
-                            <a href="https://infoscience.epfl.ch/bitstreams/21fbc446-b522-41be-8953-ab1000c0e720/download" target="_blank" rel="noopener" title="Read the paper (PDF)"><img
-                                    src="images/icon_download_dark.png" alt="Read the paper (PDF)"></a>
-                            <a href="https://infoscience.epfl.ch/entities/publication/61734b8f-fee8-400f-a17f-a9c619bf64c9" target="_blank" rel="noopener" title="Read the abstract on EPFL Infoscience"><img src="images/icon_abstract_dark.png"
-                                                                               alt="Abstract on EPFL Infoscience"></a>
+                            <a class="publication-action" href="https://infoscience.epfl.ch/entities/publication/61734b8f-fee8-400f-a17f-a9c619bf64c9" target="_blank" rel="noopener" title="Citation on EPFL Infoscience"><img aria-hidden="true" src="images/icon_cite_dark.png" alt=""><span>Citation</span></a>
+                            <a class="publication-action" href="https://infoscience.epfl.ch/bitstreams/21fbc446-b522-41be-8953-ab1000c0e720/download" target="_blank" rel="noopener" title="Read the paper (PDF)"><img aria-hidden="true" src="images/icon_download_dark.png" alt=""><span>PDF</span></a>
+                            <button class="publication-action" type="button" aria-controls="ral25_abstract" aria-expanded="false" aria-label="Show or hide abstract: Learning Inverse Hitting Problem" onclick="abstractClick('ral25_abstract', this)"><img src="images/icon_abstract_dark.png" alt="" aria-hidden="true"><span>Abstract</span></button>
                         </div>
                     </div>
 
@@ -96,6 +129,19 @@
                             (Accepted) IEEE Robotics and Automation Letters , 2025
                             (<span style="color: var(--halycon)">RA-L</span>), 2025</p>
                     </div>
+                </div>
+                <div id="ral25_abstract" hidden class="abstract">
+                    <p>
+                        This paper presents a data collection framework and a learning model to understand the motion of an object after being
+                        subject to an impulse. The data collection framework consists of an automated dual arm setup hitting an object to each
+                        other, like a collaborative air-hockey game. An impact aware extended Kalman filter is proposed for automation of the
+                        air-hockey setup which approximates the discontinuous impulse motion equations through a hitting force model by balancing
+                        the energies during collision. To capture the variance in the motion that stochasticity of friction introduces, the errors
+                        in the controls for the hitting flux, we model the stochastic relationship between hitting flux and object's resulting
+                        displacement, using full density modeling. Further we show the application of the learnt motion model for planning
+                        sequential hits with two or more robots, in a Golf-like principle, to enable an object to reach a location far beyond the
+                        reach of a single robot.
+                    </p>
                 </div>
             </div>
 
@@ -112,11 +158,9 @@
                 <div class="paper_description">
                     <div>
                         <div class="action_row" id="icra40paper">
-                            <a href="https://infoscience.epfl.ch/entities/publication/cbcd66dd-bbd4-41de-a725-43a7aaa3ddbf" target="_blank" rel="noopener" title="Citation on EPFL Infoscience"><img
-                                    src="images/icon_cite_dark.png" alt="Citation on EPFL Infoscience"></a>
-                            <a href="https://infoscience.epfl.ch/bitstreams/2ff2fa3b-f212-4be3-936d-b3d775414219/download" target="_blank" rel="noopener" title="Read the paper (PDF)"><img
-                                    src="images/icon_download_dark.png" alt="Read the paper (PDF)"></a>
-                            <button type="button" aria-controls="icra40abstract" aria-expanded="false" aria-label="Show or hide abstract: Impact Aware Extended Kalman Filter" onclick="abstractClick('icra40abstract', this)"><img src="images/icon_abstract_dark.png" alt="" aria-hidden="true"></button>
+                            <a class="publication-action" href="https://infoscience.epfl.ch/entities/publication/cbcd66dd-bbd4-41de-a725-43a7aaa3ddbf" target="_blank" rel="noopener" title="Citation on EPFL Infoscience"><img aria-hidden="true" src="images/icon_cite_dark.png" alt=""><span>Citation</span></a>
+                            <a class="publication-action" href="https://infoscience.epfl.ch/bitstreams/2ff2fa3b-f212-4be3-936d-b3d775414219/download" target="_blank" rel="noopener" title="Read the paper (PDF)"><img aria-hidden="true" src="images/icon_download_dark.png" alt=""><span>PDF</span></a>
+                            <button class="publication-action" type="button" aria-controls="icra40abstract" aria-expanded="false" aria-label="Show or hide abstract: Impact Aware Extended Kalman Filter" onclick="abstractClick('icra40abstract', this)"><img src="images/icon_abstract_dark.png" alt="" aria-hidden="true"><span>Abstract</span></button>
                         </div>
                     </div>
 
@@ -144,11 +188,9 @@
                 <div class="paper_description">
                     <div>
                         <div class="action_row" id="icra24ws_paper">
-                            <a href="resources/citations/multiple_joint_hit_WS.bib" target="_blank"><img
-                                    src="images/icon_cite_dark.png" alt="cite"></a>
-                            <a href="resources/papers/Hitting_with_Different_Joints_of_a_Robotic_Manipulator___Submitted.pdf" target="_blank"><img
-                                    src="images/icon_download_dark.png" alt="download"></a>
-                            <button type="button" aria-controls="icra24ws_abstract" aria-expanded="false" aria-label="Show or hide abstract: Hitting with different joints of a robotic manipulator" onclick="abstractClick('icra24ws_abstract', this)"><img src="images/icon_abstract_dark.png" alt="" aria-hidden="true"></button>
+                            <a class="publication-action" href="resources/citations/multiple_joint_hit_WS.bib" target="_blank"><img aria-hidden="true" src="images/icon_cite_dark.png" alt=""><span>Citation</span></a>
+                            <a class="publication-action" href="resources/papers/Hitting_with_Different_Joints_of_a_Robotic_Manipulator___Submitted.pdf" target="_blank"><img aria-hidden="true" src="images/icon_download_dark.png" alt=""><span>PDF</span></a>
+                            <button class="publication-action" type="button" aria-controls="icra24ws_abstract" aria-expanded="false" aria-label="Show or hide abstract: Hitting with different joints of a robotic manipulator" onclick="abstractClick('icra24ws_abstract', this)"><img src="images/icon_abstract_dark.png" alt="" aria-hidden="true"><span>Abstract</span></button>
                         </div>
                     </div>
 
@@ -185,11 +227,9 @@
                 <div class="paper_description">
                     <div>
                         <div class="action_row" id="tro23_paper">
-                            <a href="resources/citations/inertia_hit.bib" target="_blank"><img
-                                    src="images/icon_cite_dark.png" alt="cite"></a>
-                            <a href="resources/papers/Motion_Planning_and_Inertia_Based_Control_for_Impact_Aware_Manipulation.pdf" target="_blank"><img
-                                    src="images/icon_download_dark.png" alt="download"></a>
-                            <button type="button" aria-controls="tro23_abstract" aria-expanded="false" aria-label="Show or hide abstract: Motion Planning and Inertia Based Control for Impact Aware Manipulation" onclick="abstractClick('tro23_abstract', this)"><img src="images/icon_abstract_dark.png" alt="" aria-hidden="true"></button>
+                            <a class="publication-action" href="resources/citations/inertia_hit.bib" target="_blank"><img aria-hidden="true" src="images/icon_cite_dark.png" alt=""><span>Citation</span></a>
+                            <a class="publication-action" href="resources/papers/Motion_Planning_and_Inertia_Based_Control_for_Impact_Aware_Manipulation.pdf" target="_blank"><img aria-hidden="true" src="images/icon_download_dark.png" alt=""><span>PDF</span></a>
+                            <button class="publication-action" type="button" aria-controls="tro23_abstract" aria-expanded="false" aria-label="Show or hide abstract: Motion Planning and Inertia Based Control for Impact Aware Manipulation" onclick="abstractClick('tro23_abstract', this)"><img src="images/icon_abstract_dark.png" alt="" aria-hidden="true"><span>Abstract</span></button>
                         </div>
                     </div>
 
@@ -229,11 +269,9 @@
                 <div class="paper_description">
                     <div>
                         <div class="action_row" id="iros23_paper">
-                            <a href="resources/citations/Adaptive_EKF.bib" target="_blank"><img
-                                    src="images/icon_cite_dark.png" alt="cite"></a>
-                            <a href="resources/papers/Adaptive_Kalman_Filter.pdf" target="_blank"><img
-                                    src="images/icon_download_dark.png" alt="download"></a>
-                            <button type="button" aria-controls="iros23_abstract" aria-expanded="false" aria-label="Show or hide abstract: A Stable Adaptive Extended Kalman Filter" onclick="abstractClick('iros23_abstract', this)"><img src="images/icon_abstract_dark.png" alt="" aria-hidden="true"></button>
+                            <a class="publication-action" href="resources/citations/Adaptive_EKF.bib" target="_blank"><img aria-hidden="true" src="images/icon_cite_dark.png" alt=""><span>Citation</span></a>
+                            <a class="publication-action" href="resources/papers/Adaptive_Kalman_Filter.pdf" target="_blank"><img aria-hidden="true" src="images/icon_download_dark.png" alt=""><span>PDF</span></a>
+                            <button class="publication-action" type="button" aria-controls="iros23_abstract" aria-expanded="false" aria-label="Show or hide abstract: A Stable Adaptive Extended Kalman Filter" onclick="abstractClick('iros23_abstract', this)"><img src="images/icon_abstract_dark.png" alt="" aria-hidden="true"><span>Abstract</span></button>
                         </div>
                         <!-- <div class="action_row" style="text-align: center">
                             <a href="#iros23_abstract" target=""><img src="images/blank.png" alt="blank"></a>
@@ -277,10 +315,9 @@
             <div class="paper">
                 <div class="paper_description">
                     <div class="action_row">
-                        <a href="resources/citations/Learning_hitting.bib" target="_blank"><img
-                                src="images/icon_cite_dark.png" alt="cite"></a>
-                        <a href="resources/papers/Learning_to_Hit__A_statistical_Dynamical_System_based_approach.pdf" target="_blank"><img
-                                src="images/icon_download_dark.png" alt="download"></a>
+                        <a class="publication-action" href="resources/citations/Learning_hitting.bib" target="_blank"><img aria-hidden="true" src="images/icon_cite_dark.png" alt=""><span>Citation</span></a>
+                        <a class="publication-action" href="resources/papers/Learning_to_Hit__A_statistical_Dynamical_System_based_approach.pdf" target="_blank"><img aria-hidden="true" src="images/icon_download_dark.png" alt=""><span>PDF</span></a>
+                        <button class="publication-action" type="button" aria-controls="iros21_abstract" aria-expanded="false" aria-label="Show or hide abstract: Learning to Hit: A statistical Dynamical System based approach" onclick="abstractClick('iros21_abstract', this)"><img src="images/icon_abstract_dark.png" alt="" aria-hidden="true"><span>Abstract</span></button>
                     </div>
                     <div class="paper_title" id="pub-learning-to-hit">
                         <h2 class="paper_heading">Learning to Hit: A statistical Dynamical System based approach</h2>
@@ -291,7 +328,18 @@
                     </div>
 
                 </div>
-            </div>            
+                <div id="iros21_abstract" hidden class="abstract">
+                    <p>
+                        This paper proposes a manipulation scheme based on learning the motion of objects after being hit by a robotic
+                        end-effector. This allows for the object to be positioned at a desired location outside the physical workspace of the robot.
+                        An estimate of the object dynamics under friction and collisions is learnt and used to predict the desired hitting parameters
+                        (speed and direction), given the initial and desired location of the object. Based on the obtained hitting parameters, the desired
+                        pre-impact velocity of the end-effector is generated using a stable dynamical system. The performance of the proposed DS
+                        is validated in simulation and and is used to learn a model for hitting using real robot. The approach is tested on real robot
+                        with a KUKA LBR IIWA robot.
+                    </p>
+                </div>
+            </div>
         </div>
 
         <div class="year_block year19">
@@ -300,9 +348,9 @@
             <div class="paper">
                 <div class="paper_description">
                     <div class="action_row">
-                        <a href="resources/citations/VR_paintcopter.bib" target="_blank"><img src="images/icon_cite_dark.png" alt="cite"></a>
-                        <a href="resources/papers/A_Virtual_Reality_Interface_for_an_Autonomous_Spray_Painting_UAV.pdf" target="_blank"><img src="images/icon_download_dark.png" alt="download"></a>
-                        <button type="button" aria-controls="ral19_abstract" aria-expanded="false" aria-label="Show or hide abstract: A Virtual Reality Interface for an Autonomous Spray Painting UAV" onclick="abstractClick('ral19_abstract', this)"><img src="images/icon_abstract_dark.png" alt="" aria-hidden="true"></button>
+                        <a class="publication-action" href="resources/citations/VR_paintcopter.bib" target="_blank"><img aria-hidden="true" src="images/icon_cite_dark.png" alt=""><span>Citation</span></a>
+                        <a class="publication-action" href="resources/papers/A_Virtual_Reality_Interface_for_an_Autonomous_Spray_Painting_UAV.pdf" target="_blank"><img aria-hidden="true" src="images/icon_download_dark.png" alt=""><span>PDF</span></a>
+                        <button class="publication-action" type="button" aria-controls="ral19_abstract" aria-expanded="false" aria-label="Show or hide abstract: A Virtual Reality Interface for an Autonomous Spray Painting UAV" onclick="abstractClick('ral19_abstract', this)"><img src="images/icon_abstract_dark.png" alt="" aria-hidden="true"><span>Abstract</span></button>
                     </div>
                     <div class="paper_title">
                         <h2 class="paper_heading">A Virtual Reality Interface for an Autonomous Spray Painting UAV</h2>
@@ -342,12 +390,9 @@
                 <div class="paper_description">
                     <div>
                         <div class="action_row" id="phd_thesis">
-                            <a href="https://infoscience.epfl.ch/entities/publication/03836336-abb4-4be7-92f9-c293ac614e3c" target="_blank" rel="noopener" title="Citation on EPFL Infoscience"><img
-                                    src="images/icon_cite_dark.png" alt="Citation on EPFL Infoscience"></a>
-                            <a href="https://infoscience.epfl.ch/bitstreams/af8e28d3-5505-4ac0-a854-9522f4886df1/download" target="_blank" rel="noopener" title="Read the PhD thesis (PDF)"><img
-                                    src="images/icon_download_dark.png" alt="Read the PhD thesis (PDF)"></a>
-                            <a href="https://infoscience.epfl.ch/entities/publication/03836336-abb4-4be7-92f9-c293ac614e3c" target="_blank" rel="noopener" title="Read the abstract on EPFL Infoscience"><img src="images/icon_abstract_dark.png"
-                                                                               alt="Abstract on EPFL Infoscience"></a>
+                            <a class="publication-action" href="https://infoscience.epfl.ch/entities/publication/03836336-abb4-4be7-92f9-c293ac614e3c" target="_blank" rel="noopener" title="Citation on EPFL Infoscience"><img aria-hidden="true" src="images/icon_cite_dark.png" alt=""><span>Citation</span></a>
+                            <a class="publication-action" href="https://infoscience.epfl.ch/bitstreams/af8e28d3-5505-4ac0-a854-9522f4886df1/download" target="_blank" rel="noopener" title="Read the PhD thesis (PDF)"><img aria-hidden="true" src="images/icon_download_dark.png" alt=""><span>PDF</span></a>
+                            <a class="publication-action" href="https://infoscience.epfl.ch/entities/publication/03836336-abb4-4be7-92f9-c293ac614e3c" target="_blank" rel="noopener" title="Read the abstract on EPFL Infoscience"><img aria-hidden="true" src="images/icon_abstract_dark.png" alt=""><span>Abstract</span></a>
                         </div>
                     </div>
 
@@ -389,10 +434,9 @@
             <div style="height: 2rem"> </div>
             <div class="paper">
                 <div class="paper_description">
-                <div style="width: 6rem">
+                <div>
                     <div class="action_row">
-                        <a href="https://www.epfl.ch/labs/create/lab-automation-workshop-2022/" target="_blank"><img
-                                src="images/web_internet.png" alt="Talk details: Control and learning for industrial applications"></a>
+                        <a class="publication-action" href="https://www.epfl.ch/labs/create/lab-automation-workshop-2022/" target="_blank"><img aria-hidden="true" src="images/web_internet.png" alt=""><span>Details</span></a>
                     </div>
                 </div>
 

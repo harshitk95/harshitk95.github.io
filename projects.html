@@ -12,7 +12,7 @@
   <script type="text/javascript" src="main.js?rnd=2"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
   <link rel="shortcut icon" type="image/x-icon" href="favicon.png" />
-  <link rel="stylesheet" href="style_layout.css?rnd=1">
+  <link rel="stylesheet" href="style_layout.css?rnd=2">
 </head>
 
 <body>
@@ -24,10 +24,11 @@
             <a href="personal/personal.html">Life</a>
         </nav>
         <nav class="navcontent" aria-label="Work navigation">
-            <a href="index.html"><span class="navlogo"><img alt="" aria-hidden="true" src="images/home_green.png" width="20px" height="20px"></span><span class="navnum">01.</span> <span class="navtitle">home</span></a>
-            <a href="experience.html"><span class="navlogo"><img alt="" aria-hidden="true" src="images/experience_green.png" width="20px" height="20px"></span> <span class="navnum">01.</span> <span class="navtitle">experience</span></a>
-            <a href="publications.html"><span class="navlogo"><img alt="" aria-hidden="true" src="images/publications_green.png" width="20px" height="20px"></span><span class="navnum">03.</span> <span class="navtitle">publications</span></a>
-            <a href="index.html#footId"><span class="navlogo"><img alt="" aria-hidden="true" src="images/contact_green.png" width="20px" height="20px"></span><span class="navnum">04.</span> <span class="navtitle">contact</span></a>
+            <a href="index.html"><span class="navlogo"><img src="images/home_green.png" alt="" aria-hidden="true" width="20" height="20"></span> <span class="navnum" aria-hidden="true">01.</span> <span class="navtitle">home</span></a>
+            <a href="experience.html"><span class="navlogo"><img src="images/experience_green.png" alt="" aria-hidden="true" width="20" height="20"></span> <span class="navnum" aria-hidden="true">02.</span> <span class="navtitle">experience</span></a>
+            <a href="projects.html" aria-current="page"><span class="navlogo"><img src="images/projects_green.png" alt="" aria-hidden="true" width="20" height="20"></span> <span class="navnum" aria-hidden="true">03.</span> <span class="navtitle">projects</span></a>
+            <a href="publications.html"><span class="navlogo"><img src="images/publications_green.png" alt="" aria-hidden="true" width="20" height="20"></span> <span class="navnum" aria-hidden="true">04.</span> <span class="navtitle">publications</span></a>
+            <a href="index.html#footId"><span class="navlogo"><img src="images/contact_green.png" alt="" aria-hidden="true" width="20" height="20"></span> <span class="navnum" aria-hidden="true">05.</span> <span class="navtitle">contact</span></a>
         </nav>
     </header>
 
@@ -47,6 +48,29 @@
         <br>
         <br>
 
+
+        <div class="project_cover" id="chopstick-cable-parting">
+          <h2 class="project_title"><a href="https://harshitk95.github.io/chopstick-cable-parting/">Chopstick-Inspired Non-Prehensile Manipulation for Datacenter Automation</a></h2>
+          <div class="project">
+            <div class="project_image">
+              <img src="resources/figures/Chopstick Cable Parting/dual_arm.jpg" alt="Dual-arm UR5e setup with a chopstick tool for cable parting and a gripper for transceiver insertion">
+            </div>
+            <div class="project_description">
+              <p>
+                <span class="highlight">Description</span>: <br><br>
+                A chopstick-inspired tool parts dense cables to create clearance around a datacenter transceiver port,
+                without grasping individual cables. Four modular motion primitives - Insert, Rotate, Comb and Open -
+                combine into policies that clear clutter without explicit force sensing or cable-specific planning.
+                The approach is evaluated in MuJoCo simulation and on a dual-arm UR5e platform, where one arm
+                moves cables aside and the other inserts a transceiver into the cleared port.
+              </p>
+              <p><a class="project_more" href="https://harshitk95.github.io/chopstick-cable-parting/">Visit project site &rarr;</a></p>
+            </div>
+          </div>
+        </div>
+
+        <br>
+        <br>
 
         <div class="project_cover">
           <h2 class="project_title"><a href="standalone/whole-body-hitting/index.html">Hitting with different joints of a manipulator</a></h2>
